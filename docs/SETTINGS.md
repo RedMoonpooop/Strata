@@ -509,6 +509,7 @@ Off unless you set them. The last column says where each one is described.
 | `STRATA_Q4_PACK_S8` | on / off | NVIDIA and AMD | - |
 | `STRATA_Q4_PF_I8_DENSE` | number | NVIDIA and AMD | - |
 | `STRATA_Q4_PF_I8_MOE` | number | NVIDIA and AMD | - |
+| `STRATA_Q4_PICTURE_REUSE` | on / off | NVIDIA and AMD | - |
 | `STRATA_Q4_PLE_BATCH` | on / off | NVIDIA and AMD | - |
 | `STRATA_Q4_PLE_BATCH_EXACT` | on / off | NVIDIA and AMD | - |
 | `STRATA_Q4_PLE_SPEC_BATCH` | text | NVIDIA and AMD | - |
